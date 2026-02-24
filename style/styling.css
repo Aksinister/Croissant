@@ -1,0 +1,23 @@
+body {
+  text-align: center;
+  background: #beac8b;
+  color: #345687;
+}
+img {
+  display: block;
+  margin: 0 auto;
+  width: 400px;
+  padding: 7px;
+  border: solid 3px #345687;
+  border-radius: 7px;
+}
+a {
+  display: block;
+  margin: 0 auto;
+  color: #345687;
+}
+.links {
+  display: grid;
+  margin: 0 auto;
+  padding: 30px 50px;
+}
